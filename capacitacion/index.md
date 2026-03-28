@@ -14,6 +14,10 @@
 | State Management | 🟠 Muy probable | Diagrama + Explain-it-back | pendiente | [state-management/](state-management/README.md) |
 | Performance & Web Vitals | 🟠 Muy probable | Multiple choice + Explain-it-back | pendiente | [performance/](performance/README.md) |
 | Component Architecture | 🟠 Muy probable | Diagrama + Coding | pendiente | [component-architecture/](component-architecture/README.md) |
+| Design Patterns | 🟠 Muy probable | Explain-it-back + Coding | pendiente | [design-patterns/](design-patterns/README.md) |
+| Programación Funcional | 🟠 Muy probable | Coding + Explain-it-back | pendiente | [functional-programming/](functional-programming/README.md) |
+| GraphQL | 🟠 Muy probable | Explain-it-back + Coding | pendiente | [graphql/](graphql/README.md) |
+| Microfrontend | 🟠 Muy probable | Diagrama + Explain-it-back | pendiente | [microfrontend/](microfrontend/README.md) |
 | Testing | 🟠 Muy probable | Coding + Multiple choice | pendiente | [testing/](testing/README.md) |
 | CI/CD | 🟠 Muy probable | Multiple choice + Explain-it-back | pendiente | [cicd/](cicd/README.md) |
 | Next.js / SSR | 🟡 Probable según JD | Coding + Explain-it-back | pendiente | [nextjs/](nextjs/README.md) |
@@ -37,8 +41,6 @@
 
 ## Prioridades activas por JD
 
-> Se completa cuando hay empresas con entrevistas agendadas.
-
 | Empresa | Temas priorizados | Link |
 |---------|------------------|------|
-| — | — | — |
+| Softensity | React (IoC + event-driven), TypeScript, Microfrontend, GraphQL, Docker/CI/CD, Inglés | [empresas/softensity/](../empresas/softensity/job_description.md) |

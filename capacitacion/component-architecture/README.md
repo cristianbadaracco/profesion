@@ -38,6 +38,20 @@ Para un lead, esta es una de las áreas más importantes. Esperan que puedas **d
 - ¿Cómo manejarías la extensibilidad con `className` y `style` props?
 - ¿Qué es el patrón de "slots" en componentes?
 
+### SOLID en frontend / React
+- Explicá los 5 principios SOLID. ¿Cuáles aplican más en frontend?
+- ¿Cómo aplicarías el Single Responsibility Principle a un componente React?
+- ¿Qué es el Open/Closed Principle? Dame un ejemplo con componentes.
+- ¿Cómo aplicarías el Dependency Inversion Principle en React?
+- ¿Cuándo SOLID puede ser over-engineering en frontend?
+
+### Inversion of Control en React
+- ¿Qué es Inversion of Control (IoC)? ¿Cómo se aplica en React?
+- ¿Cómo el patrón de compound components implementa IoC?
+- ¿Cómo los custom hooks implementan IoC?
+- ¿Cuál es la diferencia entre IoC y dependency injection?
+- Mostrá un ejemplo concreto de IoC en un componente React antes y después.
+
 ---
 
 ## Contenido

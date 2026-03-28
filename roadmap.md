@@ -25,13 +25,15 @@
 >
 > El orden de reemplazo siempre sigue: 🔴 críticos → 🟠 muy probables → 🟡 probables → 🟢 lead
 
-### Semana 1 — Mar 30 → Abr 3 | JavaScript Core
-**Técnica:** Coding + Explain-it-back
-- Event loop, call stack, task queue, microtasks
-- Closures y scope
-- Prototype chain y herencia
-- `this` binding (implicit, explicit, arrow functions)
-- Hoisting (var vs let/const vs funciones)
+### Semana 1 — Mar 30 → Abr 3 | 🎯 SOFTENSITY — React + Arquitectura + Inglés
+**Prioridad por JD activo** — entrevista técnica próxima, 100% en inglés
+**Técnica:** Explain-it-back + Diagrama + Simulación en inglés
+- Inversion of Control en React (compound components, custom hooks como IoC)
+- Event-driven systems en el frontend (pub/sub, EventEmitter, custom events)
+- Microfrontend — qué son, Module Federation, cuándo usarlos
+- GraphQL — query vs mutation vs subscription, diferencias con REST
+- Docker en frontend — Dockerfile básico, variables de entorno
+- **Inglés diario:** responder preguntas del JD en inglés, frases de arquitectura
 
 ### Semana 2 — Abr 6 → Abr 10 | JavaScript Avanzado
 **Técnica:** Coding + Explain-it-back
