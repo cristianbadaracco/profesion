@@ -16,6 +16,18 @@
 
 ---
 
+## Errores comunes a evitar
+
+| ❌ Evitar | ✅ Usar |
+|---|---|
+| "childs" | "children" / "child components" |
+| "proyects" | "projects" |
+| "control of all structure" | "control over the entire structure" |
+| "more usefull" | "more useful" |
+| "that more useful" | "which is more useful" |
+
+---
+
 ## Para explicar decisiones técnicas
 
 - "The trade-off here is..."

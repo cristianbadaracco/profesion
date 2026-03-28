@@ -13,7 +13,7 @@
 | TypeScript | 🔴 Crítico | Coding + Multiple choice | pendiente | [typescript/](typescript/README.md) |
 | State Management | 🟠 Muy probable | Diagrama + Explain-it-back | pendiente | [state-management/](state-management/README.md) |
 | Performance & Web Vitals | 🟠 Muy probable | Multiple choice + Explain-it-back | pendiente | [performance/](performance/README.md) |
-| Component Architecture | 🟠 Muy probable | Diagrama + Coding | pendiente | [component-architecture/](component-architecture/README.md) |
+| Component Architecture | 🟠 Muy probable | Diagrama + Coding | en progreso | [component-architecture/](component-architecture/README.md) |
 | Design Patterns | 🟠 Muy probable | Explain-it-back + Coding | pendiente | [design-patterns/](design-patterns/README.md) |
 | Programación Funcional | 🟠 Muy probable | Coding + Explain-it-back | pendiente | [functional-programming/](functional-programming/README.md) |
 | GraphQL | 🟠 Muy probable | Explain-it-back + Coding | pendiente | [graphql/](graphql/README.md) |
