@@ -1,0 +1,17 @@
+# Claude Code
+CLAUDE.md
+.claude/
+
+# Cursor
+.cursor/
+.cursorrules
+
+# GitHub Copilot
+.github/copilot-instructions.md
+
+# Windsurf
+.windsurf/
+
+# General AI/LLM config
+.aider*
+.continue/
