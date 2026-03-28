@@ -25,6 +25,19 @@
 | "control of all structure" | "control over the entire structure" |
 | "more usefull" | "more useful" |
 | "that more useful" | "which is more useful" |
+| "the flux" | "the flow" — *flux* es un patrón de arquitectura, no flujo genérico |
+| "at the mid time" | "at the same time" |
+| "send you the component a lot of props" | "pass props to the component" — verbo correcto: *pass* |
+
+---
+
+## Para explicar Inversion of Control
+
+- "Hand control to the consumer."
+- "The component declares what it needs, but doesn't decide where it comes from."
+- "This makes the component testable in isolation."
+- "Decides how to render the data."
+- "The hook owns the logic, the component only renders."
 
 ---
 

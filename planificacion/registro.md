@@ -14,14 +14,14 @@
 
 ### 💻 Práctica
 - [x] Ejercicio: refactor `UserList` con render props
-- [ ] Corrección aplicada en el archivo (solución final guardada)
+- [x] Corrección aplicada en el archivo (solución final guardada)
 
 ### 🇬🇧 Inglés
 - [x] Frase del día: *"The trade-off is that the more flexibility you give, the more the consumer needs to understand about how the component works internally."*
 - [x] Respuesta en inglés: *"What is IoC and how have you applied it in React?"*
 
 ### 📋 Postulaciones
-- [ ] Revisar LinkedIn / Wellfound — responder mensajes o enviar aplicaciones
+- [x] Revisar LinkedIn / Wellfound — responder mensajes o enviar aplicaciones
 
 ---
 

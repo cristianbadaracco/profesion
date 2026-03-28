@@ -10,7 +10,7 @@
 |--------|----------|-----------|
 | **Estudio técnico** | 45 min | Tema de la semana — teoría + ejemplos |
 | **Práctica** | 30 min | Ejercicio asignado al tema (coding / multiple choice / diagrama) |
-| **Inglés** | 20 min | Mínimo 1 frase técnica de `capacitacion/english/frases-tecnicas.md` + simulación de pregunta o práctica de frases en contexto |
+| **Inglés** | 20 min | Mini entrevista diaria: 3 preguntas en inglés (warm-up, deep-dive técnico, behavioral). Desde desktop: escribir "mini entrevista" acá. Desde mobile: usar prompt en `capacitacion/english/mini-entrevistas.md`. Guardar log al terminar. |
 | **Postulaciones** | 30 min | Revisar LinkedIn/Wellfound, responder mensajes, enviar aplicaciones, follow-ups |
 
 > Si hay una entrevista agendada próxima, los bloques de estudio y práctica se redirigen al tech stack específico del JD. Ver carpeta `empresas/[empresa]/job_description.md`.

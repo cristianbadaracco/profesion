@@ -2,7 +2,7 @@
 
 **Criticidad:** Transversal — se practica todos los días
 **Técnica:** Simulación de pregunta + evaluación de frases
-**Estado:** pendiente
+**Estado:** en progreso
 
 ---
 
@@ -32,7 +32,7 @@ Cada sesión elige una de estas modalidades:
 
 ## Simulaciones pasadas
 
-> Se agregan los ejercicios realizados con fecha y feedback.
+- [Sesión 1 · 2026-03-28 · IoC en React](mini-entrevistas.md#sesión-1--2026-03-28--tema-ioc-en-react) — Q2 circular, buenos ejemplos reales, Q3 la mejor
 
 ---
 
