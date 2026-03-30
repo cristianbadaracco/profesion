@@ -9,11 +9,12 @@
 | Tema | Criticidad | Técnica de estudio | Estado | Archivo |
 |------|-----------|-------------------|--------|---------|
 | JavaScript Core | 🔴 Crítico | Coding + Explain-it-back | pendiente | [javascript/](javascript/README.md) |
-| React | 🔴 Crítico | Coding + Explain-it-back | pendiente | [react/](react/README.md) |
+| React | 🔴 Crítico | Coding + Explain-it-back | en progreso | [react/](react/README.md) |
 | TypeScript | 🔴 Crítico | Coding + Multiple choice | pendiente | [typescript/](typescript/README.md) |
 | State Management | 🟠 Muy probable | Diagrama + Explain-it-back | pendiente | [state-management/](state-management/README.md) |
 | Performance & Web Vitals | 🟠 Muy probable | Multiple choice + Explain-it-back | pendiente | [performance/](performance/README.md) |
 | Component Architecture | 🟠 Muy probable | Diagrama + Coding | en progreso | [component-architecture/](component-architecture/README.md) |
+| Event-Driven Systems | 🟠 Muy probable | Explain-it-back + Coding | en progreso | [event-driven/](event-driven/README.md) |
 | Design Patterns | 🟠 Muy probable | Explain-it-back + Coding | pendiente | [design-patterns/](design-patterns/README.md) |
 | Programación Funcional | 🟠 Muy probable | Coding + Explain-it-back | pendiente | [functional-programming/](functional-programming/README.md) |
 | GraphQL | 🟠 Muy probable | Explain-it-back + Coding | pendiente | [graphql/](graphql/README.md) |
@@ -44,3 +45,4 @@
 | Empresa | Temas priorizados | Link |
 |---------|------------------|------|
 | Softensity | React (IoC + event-driven), TypeScript, Microfrontend, GraphQL, Docker/CI/CD, Inglés | [empresas/softensity/](../empresas/softensity/job_description.md) |
+| Sentra | React (hooks avanzados, patrones), TypeScript, JavaScript Core, Component Architecture, Electron (bonus) | [empresas/sentra/](../empresas/sentra/job_description.md) |

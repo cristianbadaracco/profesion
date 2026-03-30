@@ -7,25 +7,26 @@
 
 ---
 
-## Hoy — 2026-03-28 (Sábado)
+## Hoy — 2026-03-30 (Lunes)
 
 ### 🧠 Estudio técnico
-- [x] IoC en React — teoría (render props, compound components, custom hooks)
+- [x] React hooks avanzados — useCallback, useMemo, memo, cuándo y por qué
 
 ### 💻 Práctica
-- [x] Ejercicio: refactor `UserList` con render props
-- [x] Corrección aplicada en el archivo (solución final guardada)
+- [x] Ejercicio: identificar re-renders innecesarios y aplicar useCallback/useMemo
 
 ### 🇬🇧 Inglés
-- [x] Frase del día: *"The trade-off is that the more flexibility you give, the more the consumer needs to understand about how the component works internally."*
-- [x] Respuesta en inglés: *"What is IoC and how have you applied it in React?"*
+- [x] Mini entrevista: warm-up + deep-dive sobre hooks de optimización + behavioral (ownership/startup)
 
 ### 📋 Postulaciones
-- [x] Revisar LinkedIn / Wellfound — responder mensajes o enviar aplicaciones
+- [x] Postulaciones enviadas antes de la sesión
 
 ---
 
 ## Historial
+
+### 2026-03-30
+**Postulaciones:** ✅ Respondió mensajes y envió aplicaciones antes de la sesión de estudio.
 
 ### 2026-03-28
 **Estudio técnico:** ✅ IoC en React — render props, compound components, custom hooks

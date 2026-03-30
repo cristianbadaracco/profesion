@@ -25,15 +25,20 @@
 >
 > El orden de reemplazo siempre sigue: 🔴 críticos → 🟠 muy probables → 🟡 probables → 🟢 lead
 
-### Semana 1 — Mar 30 → Abr 3 | 🎯 SOFTENSITY — React + Arquitectura + Inglés
-**Prioridad por JD activo** — entrevista técnica próxima, 100% en inglés
-**Técnica:** Explain-it-back + Diagrama + Simulación en inglés
-- Inversion of Control en React (compound components, custom hooks como IoC)
-- Event-driven systems en el frontend (pub/sub, EventEmitter, custom events)
-- Microfrontend — qué son, Module Federation, cuándo usarlos
-- GraphQL — query vs mutation vs subscription, diferencias con REST
-- Docker en frontend — Dockerfile básico, variables de entorno
-- **Inglés diario:** responder preguntas del JD en inglés, frases de arquitectura
+### Semana 1 — Mar 30 → Abr 3 | 🎯 SENTRA — React Hooks + TypeScript + JS Core
+**Prioridad por JD activo** — entrevista el 2026-04-06, 100% en inglés
+**Técnica:** Explain-it-back + Coding + Behavioral (STAR)
+
+| Día | Tema |
+|-----|------|
+| Lun 30 | React hooks avanzados — useCallback, useMemo, memo |
+| Mar 31 | TypeScript — generics, utility types, tipado de componentes |
+| Mié 1  | JavaScript Core — event loop, closures, async/await, Promise.all |
+| Jue 2  | Component Architecture — cuándo extraer hooks, diseño de APIs de componentes |
+| Vie 3  | Behavioral en inglés — ownership, startup pace, trabajo con diseñadores (STAR) |
+
+- **Inglés diario:** responder preguntas del JD de Sentra en inglés
+- ⚠️ Softensity: temas (event-driven, microfrontend, GraphQL, Docker) se retoman semana 2
 
 ### Semana 2 — Abr 6 → Abr 10 | JavaScript Avanzado
 **Técnica:** Coding + Explain-it-back

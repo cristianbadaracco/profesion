@@ -8,6 +8,8 @@ Each topic links back to its full file for deeper reading.
 ## Table of Contents
 
 - [Inversion of Control in React](#inversion-of-control-in-react)
+- [Event-Driven Systems in the Frontend](#event-driven-systems-in-the-frontend)
+- [useCallback, useMemo and memo](#usecallback-usememo-and-memo)
 
 ---
 
@@ -162,5 +164,147 @@ function MySelect() {
 
 **What went well:** solid structure, correct use of all three patterns, clear real-world examples.
 **To improve:** "proyects→projects", "childs→children", "control of all structure→control over the entire structure". Remember to always close with the trade-off.
+
+---
+
+## Event-Driven Systems in the Frontend
+
+*Studied: 2026-03-30 | Full notes: [event-driven/README.md](event-driven/README.md)*
+
+### What is it?
+
+An architectural pattern where components communicate through **events** instead of calling each other directly. The emitter doesn't know who's listening. The listener doesn't know who emitted. This decouples the code.
+
+```
+Emitter → [ event bus ] → Subscriber A
+                        → Subscriber B
+```
+
+### EventEmitter from scratch
+
+```js
+class EventEmitter {
+  constructor() { this.events = {}; }
+
+  on(event, listener) {
+    if (!this.events[event]) this.events[event] = [];
+    this.events[event].push(listener);
+    return this;
+  }
+
+  emit(event, ...args) {
+    this.events[event]?.forEach(listener => listener(...args));
+    return this;
+  }
+
+  off(event, listener) {
+    this.events[event] = this.events[event]?.filter(l => l !== listener);
+    return this;
+  }
+}
+
+export const eventBus = new EventEmitter(); // singleton
+```
+
+### Custom DOM Events
+
+```js
+// Emit
+document.dispatchEvent(new CustomEvent('cart:updated', {
+  detail: { itemCount: 3 },
+  bubbles: true,
+}));
+
+// Listen
+document.addEventListener('cart:updated', (e) => console.log(e.detail.itemCount));
+```
+
+### In React — always clean up
+
+```tsx
+useEffect(() => {
+  const handler = () => setOpen(prev => !prev);
+  eventBus.on('sidebar:toggle', handler);
+  return () => eventBus.off('sidebar:toggle', handler); // prevents memory leaks
+}, []);
+```
+
+### When to use vs alternatives
+
+| Situation | Recommended |
+|-----------|------------|
+| Parent-child communication | Props / callbacks |
+| Shared state across components | Context or Zustand |
+| Unrelated components (same app) | EventEmitter / event bus |
+| Microfrontends or decoupled modules | Custom DOM events or EventEmitter |
+
+### Key trade-offs
+
+- **Pro:** decouples components that shouldn't know each other, no prop drilling, no external library needed
+- **Con:** hard to trace who emits/listens, no strong typing, memory leaks if cleanup is skipped
+
+### Interview answer (reference)
+
+> *"Event-driven systems use the pub/sub pattern: one part of the app emits an event, another part listens — without either knowing about the other. In JavaScript, you can implement this with a simple EventEmitter class. In the browser, you can also use custom DOM events with `CustomEvent` and `dispatchEvent`. In React, the most common use case is communicating between components that don't share a parent without adding global state — for example, a sidebar toggle triggered from a completely different part of the tree. The key thing in React is always cleaning up in `useEffect`'s return function, otherwise you accumulate listeners on every render and create memory leaks."*
+
+---
+
+## useCallback, useMemo and memo
+
+*Studied: 2026-03-30 | Full notes: [react/README.md](react/README.md)*
+
+### What is the problem they solve?
+
+React re-renders a component when state or props change — which means functions and objects are re-created on every render with new references. This breaks `memo` optimizations on child components.
+
+### `memo` — skip re-render when props haven't changed
+
+```tsx
+const Child = memo(function Child({ onClick }: { onClick: () => void }) {
+  return <button onClick={onClick}>Click</button>;
+});
+```
+
+Shallow comparison of props. Only works if the props are stable references.
+
+### `useCallback` — stabilize function references
+
+```tsx
+const handleClick = useCallback(() => {
+  sendData(userId);
+}, [userId]); // re-created only when userId changes
+```
+
+Use when passing a function to a `memo`-wrapped child. Watch out for stale closures — missing dependencies mean the function closes over an old value.
+
+### `useMemo` — stabilize computed values and object references
+
+```tsx
+// Expensive computation
+const filtered = useMemo(
+  () => products.filter(p => p.category === filter),
+  [products, filter]
+);
+
+// Stable object reference for memo'd child
+const config = useMemo(() => ({ userId, theme }), [userId, theme]);
+```
+
+### When NOT to use them
+
+| Situation | Use? |
+|-----------|------|
+| Simple component, rarely re-renders | No — unnecessary overhead |
+| Function not passed as prop | No — `useCallback` adds nothing |
+| Trivial calculation | No — `useMemo` has its own cost |
+| Large list with complex filtering/sorting | Yes |
+| Function passed to `memo`-wrapped child | Yes |
+| Object/array passed as prop | Yes |
+
+> **Rule of thumb:** measure first with React DevTools Profiler. Optimize after, not before.
+
+### Interview answer (reference)
+
+> *"`useCallback`, `useMemo` and `memo` are all about referential stability. React re-creates functions and objects on every render, which gives them new references each time. If you pass those to a child wrapped in `memo`, the child re-renders anyway because `memo` does a shallow comparison. `useCallback` stabilizes function references, `useMemo` stabilizes computed values and objects, and `memo` tells React to skip re-rendering the child if its props haven't changed. The important thing is knowing when not to use them — each one has its own overhead. I always measure with the Profiler first instead of adding them preemptively."*
 
 ---

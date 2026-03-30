@@ -28,6 +28,12 @@
 | "the flux" | "the flow" — *flux* es un patrón de arquitectura, no flujo genérico |
 | "at the mid time" | "at the same time" |
 | "send you the component a lot of props" | "pass props to the component" — verbo correcto: *pass* |
+| "stable preference" | "stable reference" |
+| "grab a component" | "wrap a component" |
+| "memo hook" | "React.memo" — es un HOC, no un hook |
+| "steady reference" | "stable reference" |
+| "we're gonna apply nothing" | "we wouldn't apply any optimization" |
+| "page speed / spaCy values" | "page speed metrics" / "Core Web Vitals" |
 
 ---
 
@@ -71,6 +77,20 @@
 - "After profiling, we identified that..."
 - "We shaved about X milliseconds off the LCP by..."
 - "The bundle was growing because of... so we did code splitting at the route level."
+- "We implemented route-based code splitting to reduce the initial bundle size."
+- "We discovered components were re-rendering even when their props didn't change."
+- "We applied memoization strategically — only where we measured an actual problem."
+- "The result was a significant reduction in re-renders and faster page load times."
+
+## Para hablar de useCallback / useMemo / memo
+
+- "wrap a component with React.memo" — ❌ no "grab"
+- "pass a function as a prop" — ❌ no "bus", no "send"
+- "a stable reference" — ❌ no "stable preference", no "steady reference"
+- "useCallback caches a function reference."
+- "useMemo caches a computed value."
+- "They solve the same problem — stable references for React.memo — but for different data types."
+- "React dot memo" — pronunciación correcta de React.memo
 
 ---
 
